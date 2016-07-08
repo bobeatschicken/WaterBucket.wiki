@@ -22,15 +22,13 @@ Welcome to the WaterBucket wiki!
 
 #### Objective
 [explain the goal of the game]
-Catch as many water droplets in the bucket as you can.
-
+Throw shurikens at enemy ninjas to prevent them from passing by you.
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
-The x-position of the bucket will follow the x-position of your mouse.
-
+The up/down arrow keys will move your ninja up/down the terrain, and pressing the space bar will throw out a shuriken
 #### Level Design
 [describe what a typical level or puzzle would look like]
-There would only be one "level," where the user tries to catch as many water droplets in the bucket until the user misses three, at which point the game is over.
+There would only be one "level," where the user tries to stop as many enemy ninjas as possible until 5 ninjas have passed by him, in which the game will be over at that point.
 
 [Back to top ^](#)
 
@@ -43,12 +41,14 @@ There would only be one "level," where the user tries to catch as many water dro
 There will be a home screen with a play button, and the play button will start the game.
 #### Controls/Input
 [describe the control scheme used in the game]
-The user will just move the mouse wherever he wants the bucket to go.
+The user will use the arrow keys for movement and the spacebar to throw out shurikens.
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+I will need SKS files for things like the user's ninja, enemy ninjas, shurikens, etc. In addition I'll need a GameViewController Scene to cycle through the main and game scenes.
 * SKS
   * [list SKS files you will need to create]
+SKS file for user's ninja, enemy ninjas, and shurikens
 
 [Back to top ^](#)
 
