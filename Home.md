@@ -1,1 +1,1 @@
-Welcome to the WaterBucket wiki!
+Welcome to the TankArena wiki!
